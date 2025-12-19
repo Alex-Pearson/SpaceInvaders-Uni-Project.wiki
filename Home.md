@@ -3,6 +3,6 @@ Home
 ├── Player Controls
 ├── Shooting System
 ├── Collision Detection
-├── Player Health & Lives
+├── Player Lives
 ├── Known Issues
 └── Future Improvements
